@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice.new@example.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "role": "user"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Hello World",
+      "body": "This is my first post!",
+      "userId": 1,
+      "published": true
+    },
+    {
+      "id": 2,
+      "title": "Python Tips",
+      "body": "Here are some useful Python tips...",
+      "userId": 1,
+      "published": true
+    },
+    {
+      "id": 3,
+      "title": "Draft Post",
+      "body": "Work in progress...",
+      "userId": 2,
+      "published": false
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "author": "Bob",
+      "text": "Great post!"
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "author": "Charlie",
+      "text": "Thanks for sharing!"
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "author": "Bob",
+      "text": "Very helpful!"
+    }
+  ]
+}
